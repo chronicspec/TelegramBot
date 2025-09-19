@@ -1,0 +1,1195 @@
+2025-09-18 01:46:10,585 - job_scheduler - ERROR - Error setting up job weekly_summary: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:46:10,586 - job_scheduler - ERROR - ❌ Failed to setup: Weekly summary on Sundays 18:00 VN (11:00 UTC)
+2025-09-18 01:46:10,588 - job_scheduler - ERROR - Error setting up job data_cleanup: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:46:10,588 - job_scheduler - ERROR - ❌ Failed to setup: Data cleanup on Mondays 02:00 UTC
+2025-09-18 01:46:10,782 - __main__ - ERROR - ❌ Fatal error in main application: Updater.start_polling() got an unexpected keyword argument 'read_timeout'
+2025-09-18 01:46:10,783 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 143, in main_async
+    await application.updater.start_polling(
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        allowed_updates=['message', 'callback_query', 'inline_query'],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        bootstrap_retries=5
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: Updater.start_polling() got an unexpected keyword argument 'read_timeout'
+2025-09-18 01:46:10,799 - __main__ - ERROR - Critical application error: Updater.start_polling() got an unexpected keyword argument 'read_timeout'
+2025-09-18 01:46:10,800 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 183, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 143, in main_async
+    await application.updater.start_polling(
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        allowed_updates=['message', 'callback_query', 'inline_query'],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        bootstrap_retries=5
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: Updater.start_polling() got an unexpected keyword argument 'read_timeout'
+2025-09-18 01:53:34,762 - job_scheduler - ERROR - Error setting up job weekly_summary: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:53:34,762 - job_scheduler - ERROR - ❌ Failed to setup: Weekly summary on Sundays 18:00 VN (11:00 UTC)
+2025-09-18 01:53:34,765 - job_scheduler - ERROR - Error setting up job data_cleanup: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:53:34,765 - job_scheduler - ERROR - ❌ Failed to setup: Data cleanup on Mondays 02:00 UTC
+2025-09-18 01:53:35,176 - __main__ - ERROR - ❌ Fatal error in main application: 'Updater' object has no attribute 'idle'
+2025-09-18 01:53:35,176 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 162, in main_async
+    await application.updater.idle()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute 'idle'
+2025-09-18 01:53:35,792 - __main__ - ERROR - Critical application error: 'Updater' object has no attribute 'idle'
+2025-09-18 01:53:35,792 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 189, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 162, in main_async
+    await application.updater.idle()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute 'idle'
+2025-09-18 01:55:11,797 - job_scheduler - ERROR - Error setting up job weekly_summary: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:55:11,798 - job_scheduler - ERROR - ❌ Failed to setup: Weekly summary on Sundays 18:00 VN (11:00 UTC)
+2025-09-18 01:55:11,800 - job_scheduler - ERROR - Error setting up job data_cleanup: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:55:11,800 - job_scheduler - ERROR - ❌ Failed to setup: Data cleanup on Mondays 02:00 UTC
+2025-09-18 01:55:12,007 - __main__ - ERROR - ❌ Fatal error in main application: Updater.start_polling() got an unexpected keyword argument 'write_timeout'
+2025-09-18 01:55:12,008 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 143, in main_async
+    await application.updater.start_polling(
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        allowed_updates=['message', 'callback_query', 'inline_query'],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        # bootstrap_retries=5,  # <-- Remove if not supported
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: Updater.start_polling() got an unexpected keyword argument 'write_timeout'
+2025-09-18 01:55:12,033 - __main__ - ERROR - Critical application error: Updater.start_polling() got an unexpected keyword argument 'write_timeout'
+2025-09-18 01:55:12,034 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 183, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 143, in main_async
+    await application.updater.start_polling(
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        allowed_updates=['message', 'callback_query', 'inline_query'],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        # bootstrap_retries=5,  # <-- Remove if not supported
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: Updater.start_polling() got an unexpected keyword argument 'write_timeout'
+2025-09-18 01:56:33,567 - app_initializer - ERROR - ❌ Failed to initialize bot: Timed out
+2025-09-18 01:56:33,568 - __main__ - ERROR - ❌ Fatal error in main application: Timed out
+2025-09-18 01:56:33,569 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 105, in main_async
+    application = await initialize_bot()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\app_initializer.py", line 273, in initialize_bot
+    bot_info = await app.bot.get_me()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_extbot.py", line 1999, in get_me
+    return await super().get_me(
+           ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 985, in get_me
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_httpxrequest.py", line 296, in do_request
+    raise TimedOut from err
+telegram.error.TimedOut: Timed out
+2025-09-18 01:56:33,716 - __main__ - ERROR - Critical application error: Timed out
+2025-09-18 01:56:33,716 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 185, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 105, in main_async
+    application = await initialize_bot()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\app_initializer.py", line 273, in initialize_bot
+    bot_info = await app.bot.get_me()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_extbot.py", line 1999, in get_me
+    return await super().get_me(
+           ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 985, in get_me
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_httpxrequest.py", line 296, in do_request
+    raise TimedOut from err
+telegram.error.TimedOut: Timed out
+2025-09-18 01:57:49,780 - job_scheduler - ERROR - Error setting up job weekly_summary: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:57:49,780 - job_scheduler - ERROR - ❌ Failed to setup: Weekly summary on Sundays 18:00 VN (11:00 UTC)
+2025-09-18 01:57:49,783 - job_scheduler - ERROR - Error setting up job data_cleanup: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:57:49,784 - job_scheduler - ERROR - ❌ Failed to setup: Data cleanup on Mondays 02:00 UTC
+2025-09-18 01:57:50,056 - __main__ - ERROR - ❌ Fatal error in main application: Cannot close a running event loop
+2025-09-18 01:57:50,057 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1054, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1075, in __run
+    loop.run_until_complete(self.stop())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 153, in main_async
+    await application.run_polling(allowed_updates=['message', 'callback_query', 'inline_query'])
+          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1084, in __run
+    loop.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 684, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
+2025-09-18 01:57:50,096 - __main__ - ERROR - Critical application error: Cannot close a running event loop
+2025-09-18 01:57:50,096 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1054, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1075, in __run
+    loop.run_until_complete(self.stop())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 185, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 153, in main_async
+    await application.run_polling(allowed_updates=['message', 'callback_query', 'inline_query'])
+          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1084, in __run
+    loop.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 684, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
+2025-09-18 01:59:20,793 - job_scheduler - ERROR - Error setting up job weekly_summary: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:59:20,793 - job_scheduler - ERROR - ❌ Failed to setup: Weekly summary on Sundays 18:00 VN (11:00 UTC)
+2025-09-18 01:59:20,795 - job_scheduler - ERROR - Error setting up job data_cleanup: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 01:59:20,795 - job_scheduler - ERROR - ❌ Failed to setup: Data cleanup on Mondays 02:00 UTC
+2025-09-18 01:59:21,059 - __main__ - ERROR - ❌ Fatal error in main application: Cannot close a running event loop
+2025-09-18 01:59:21,060 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1054, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1075, in __run
+    loop.run_until_complete(self.stop())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 153, in main_async
+    await application.run_polling(allowed_updates=['message', 'callback_query', 'inline_query'])
+          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1084, in __run
+    loop.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 684, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
+2025-09-18 01:59:21,077 - __main__ - ERROR - Critical application error: Cannot close a running event loop
+2025-09-18 01:59:21,077 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1054, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1075, in __run
+    loop.run_until_complete(self.stop())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 185, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 153, in main_async
+    await application.run_polling(allowed_updates=['message', 'callback_query', 'inline_query'])
+          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1084, in __run
+    loop.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 684, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
+2025-09-18 02:00:15,233 - job_scheduler - ERROR - Error setting up job weekly_summary: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 02:00:15,233 - job_scheduler - ERROR - ❌ Failed to setup: Weekly summary on Sundays 18:00 VN (11:00 UTC)
+2025-09-18 02:00:15,234 - job_scheduler - ERROR - Error setting up job data_cleanup: 'JobQueue' object has no attribute 'run_weekly'
+2025-09-18 02:00:15,234 - job_scheduler - ERROR - ❌ Failed to setup: Data cleanup on Mondays 02:00 UTC
+2025-09-18 02:00:15,464 - __main__ - ERROR - ❌ Fatal error in main application: Cannot close a running event loop
+2025-09-18 02:00:15,464 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1054, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1075, in __run
+    loop.run_until_complete(self.stop())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 153, in main_async
+    await application.run_polling(allowed_updates=['message', 'callback_query', 'inline_query'])
+          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1084, in __run
+    loop.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 684, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
+2025-09-18 02:00:15,485 - __main__ - ERROR - Critical application error: Cannot close a running event loop
+2025-09-18 02:00:15,485 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1054, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1075, in __run
+    loop.run_until_complete(self.stop())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 185, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 153, in main_async
+    await application.run_polling(allowed_updates=['message', 'callback_query', 'inline_query'])
+          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1084, in __run
+    loop.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 684, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
+2025-09-18 02:02:33,925 - __main__ - ERROR - ❌ Fatal error in main application: Cannot close a running event loop
+2025-09-18 02:02:33,926 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1054, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1079, in __run
+    loop.run_until_complete(self.shutdown())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 106, in main_async
+    application.run_polling(allowed_updates=['message', 'callback_query', 'inline_query'])
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1084, in __run
+    loop.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 684, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
+2025-09-18 02:02:33,932 - __main__ - ERROR - Critical application error: Cannot close a running event loop
+2025-09-18 02:02:33,932 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1054, in __run
+    loop.run_until_complete(self._bootstrap_initialize(max_retries=bootstrap_retries))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1079, in __run
+    loop.run_until_complete(self.shutdown())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 697, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 633, in _check_running
+    raise RuntimeError('This event loop is already running')
+RuntimeError: This event loop is already running
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 186, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 106, in main_async
+    application.run_polling(allowed_updates=['message', 'callback_query', 'inline_query'])
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 1084, in __run
+    loop.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\proactor_events.py", line 684, in close
+    raise RuntimeError("Cannot close a running event loop")
+RuntimeError: Cannot close a running event loop
+2025-09-18 02:03:24,489 - __main__ - ERROR - ❌ Fatal error in main application: This Updater is still running!
+2025-09-18 02:03:24,491 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 110, in main_async
+    await application.shutdown()
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 547, in shutdown
+    await self.updater.shutdown()
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_updater.py", line 197, in shutdown
+    raise RuntimeError("This Updater is still running!")
+RuntimeError: This Updater is still running!
+2025-09-18 02:03:24,495 - telegram.ext.Updater - ERROR - Error while calling `get_updates` one more time to mark all fetched updates as read: %s. Suppressing error to ensure graceful shutdown. When polling for updates is restarted, updates may be fetched again. Please adjust timeouts via `ApplicationBuilder` or the parameter `get_updates_request` of `Bot`.
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 110, in main_async
+    await application.shutdown()
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 547, in shutdown
+    await self.updater.shutdown()
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_updater.py", line 197, in shutdown
+    raise RuntimeError("This Updater is still running!")
+RuntimeError: This Updater is still running!
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_httpxrequest.py", line 254, in do_request
+    raise RuntimeError("This HTTPXRequest is not initialized!")
+RuntimeError: This HTTPXRequest is not initialized!
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_updater.py", line 399, in _get_updates_cleanup
+    await self.bot.get_updates(
+    ...<4 lines>...
+    )
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_extbot.py", line 676, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 4780, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\request\_baserequest.py", line 317, in _request_wrapper
+    raise NetworkError(f"Unknown error in HTTP implementation: {exc!r}") from exc
+telegram.error.NetworkError: Unknown error in HTTP implementation: RuntimeError('This HTTPXRequest is not initialized!')
+2025-09-18 02:03:24,503 - __main__ - ERROR - Critical application error: This Updater is still running!
+2025-09-18 02:03:24,503 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 190, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 110, in main_async
+    await application.shutdown()
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_application.py", line 547, in shutdown
+    await self.updater.shutdown()
+  File "E:\Code\Project\Python\Telegram Study Assistant\venv\Lib\site-packages\telegram\ext\_updater.py", line 197, in shutdown
+    raise RuntimeError("This Updater is still running!")
+RuntimeError: This Updater is still running!
+2025-09-18 14:46:52,377 - app_initializer - ERROR - ❌ Failed to initialize bot: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:46:52,378 - __main__ - ERROR - ❌ Fatal error in main application: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:46:52,378 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 105, in main_async
+    application = await initialize_bot()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\app_initializer.py", line 272, in initialize_bot
+    .build()
+     ~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_applicationbuilder.py", line 312, in build
+    updater = Updater(bot=bot, update_queue=update_queue)
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 128, in __init__
+    self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:46:52,383 - __main__ - ERROR - Critical application error: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:46:52,383 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 178, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 105, in main_async
+    application = await initialize_bot()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\app_initializer.py", line 272, in initialize_bot
+    .build()
+     ~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_applicationbuilder.py", line 312, in build
+    updater = Updater(bot=bot, update_queue=update_queue)
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 128, in __init__
+    self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:47:23,103 - app_initializer - ERROR - ❌ Failed to initialize bot: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:47:23,104 - __main__ - ERROR - ❌ Fatal error in main application: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:47:23,104 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 105, in main_async
+    application = await initialize_bot()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\app_initializer.py", line 272, in initialize_bot
+    .build()
+     ~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_applicationbuilder.py", line 312, in build
+    updater = Updater(bot=bot, update_queue=update_queue)
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 128, in __init__
+    self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:47:23,108 - __main__ - ERROR - Critical application error: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:47:23,108 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 178, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 105, in main_async
+    application = await initialize_bot()
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\app_initializer.py", line 272, in initialize_bot
+    .build()
+     ~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_applicationbuilder.py", line 312, in build
+    updater = Updater(bot=bot, update_queue=update_queue)
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_updater.py", line 128, in __init__
+    self.__polling_cleanup_cb: Optional[Callable[[], Coroutine[Any, Any, None]]] = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute '_Updater__polling_cleanup_cb' and no __dict__ for setting new attributes
+2025-09-18 14:49:35,049 - job_scheduler - ERROR - Error setting up job daily_checklist: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:35,049 - job_scheduler - ERROR - ❌ Failed to setup: Daily checklist at 08:00 VN (01:00:00 UTC)
+2025-09-18 14:49:35,050 - job_scheduler - ERROR - Error setting up job nightly_quiz: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:35,051 - job_scheduler - ERROR - ❌ Failed to setup: Nightly quiz at 20:00 VN (13:00:00 UTC)
+2025-09-18 14:49:35,052 - job_scheduler - ERROR - Error setting up job weekly_summary: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:35,052 - job_scheduler - ERROR - ❌ Failed to setup: Weekly summary on Sundays 18:00 VN (11:00 UTC)
+2025-09-18 14:49:35,053 - job_scheduler - ERROR - Error setting up job inactive_reminder: 'NoneType' object has no attribute 'run_repeating'
+2025-09-18 14:49:35,053 - job_scheduler - ERROR - ❌ Failed to setup: Inactive user reminders every 3 days at 16:00 VN (09:00 UTC)
+2025-09-18 14:49:35,053 - job_scheduler - ERROR - Error setting up job motivation_message: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:35,053 - job_scheduler - ERROR - ❌ Failed to setup: Motivation messages at 19:00 VN (12:00 UTC)
+2025-09-18 14:49:35,053 - job_scheduler - ERROR - Error setting up job data_cleanup: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:35,054 - job_scheduler - ERROR - ❌ Failed to setup: Data cleanup on Mondays 02:00 UTC
+2025-09-18 14:49:35,054 - job_scheduler - ERROR - ❌ 2 critical jobs failed to setup!
+2025-09-18 14:49:35,448 - __main__ - ERROR - ❌ Fatal error in main application: 'Updater' object has no attribute 'idle'
+2025-09-18 14:49:35,449 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 151, in main_async
+    await application.updater.idle()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute 'idle'
+2025-09-18 14:49:36,052 - __main__ - ERROR - Critical application error: 'Updater' object has no attribute 'idle'
+2025-09-18 14:49:36,052 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 178, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 151, in main_async
+    await application.updater.idle()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute 'idle'
+2025-09-18 14:49:56,499 - job_scheduler - ERROR - Error setting up job daily_checklist: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:56,499 - job_scheduler - ERROR - ❌ Failed to setup: Daily checklist at 08:00 VN (01:00:00 UTC)
+2025-09-18 14:49:56,499 - job_scheduler - ERROR - Error setting up job nightly_quiz: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:56,500 - job_scheduler - ERROR - ❌ Failed to setup: Nightly quiz at 20:00 VN (13:00:00 UTC)
+2025-09-18 14:49:56,500 - job_scheduler - ERROR - Error setting up job weekly_summary: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:56,500 - job_scheduler - ERROR - ❌ Failed to setup: Weekly summary on Sundays 18:00 VN (11:00 UTC)
+2025-09-18 14:49:56,500 - job_scheduler - ERROR - Error setting up job inactive_reminder: 'NoneType' object has no attribute 'run_repeating'
+2025-09-18 14:49:56,501 - job_scheduler - ERROR - ❌ Failed to setup: Inactive user reminders every 3 days at 16:00 VN (09:00 UTC)
+2025-09-18 14:49:56,501 - job_scheduler - ERROR - Error setting up job motivation_message: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:56,501 - job_scheduler - ERROR - ❌ Failed to setup: Motivation messages at 19:00 VN (12:00 UTC)
+2025-09-18 14:49:56,501 - job_scheduler - ERROR - Error setting up job data_cleanup: 'NoneType' object has no attribute 'run_daily'
+2025-09-18 14:49:56,501 - job_scheduler - ERROR - ❌ Failed to setup: Data cleanup on Mondays 02:00 UTC
+2025-09-18 14:49:56,501 - job_scheduler - ERROR - ❌ 2 critical jobs failed to setup!
+2025-09-18 14:49:56,889 - __main__ - ERROR - ❌ Fatal error in main application: 'Updater' object has no attribute 'idle'
+2025-09-18 14:49:56,889 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 151, in main_async
+    await application.updater.idle()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute 'idle'
+2025-09-18 14:49:57,482 - __main__ - ERROR - Critical application error: 'Updater' object has no attribute 'idle'
+2025-09-18 14:49:57,482 - __main__ - ERROR - Exception details:
+Traceback (most recent call last):
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 178, in main
+    asyncio.run(main_async())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 721, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "E:\Code\Project\Python\Telegram Study Assistant\main.py", line 151, in main_async
+    await application.updater.idle()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Updater' object has no attribute 'idle'
+2025-09-18 14:52:27,734 - database - ERROR - Error saving user 1757878121: table users has no column named username
+2025-09-18 14:52:27,735 - app_initializer - ERROR - Exception while handling update Update(message=Message(channel_chat_created=False, chat=Chat(first_name='duong', id=1757878121, last_name='nguyen', type=<ChatType.PRIVATE>), date=datetime.datetime(2025, 9, 18, 7, 52, 27, tzinfo=datetime.timezone.utc), delete_chat_photo=False, entities=(MessageEntity(length=6, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='duong', id=1757878121, is_bot=False, language_code='en', last_name='nguyen'), group_chat_created=False, message_id=33, supergroup_chat_created=False, text='/start'), update_id=950112111): table users has no column named username
+2025-09-18 14:54:35,373 - telegram.ext.Application - CRITICAL - Fetching updates was aborted due to CancelledError(). Suppressing exception to ensure graceful shutdown.
+Traceback (most recent call last):
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 708, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 679, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 1989, in _run_once
+    event_list = self._selector.select(timeout)
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 446, in select
+    self._poll(timeout)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 775, in _poll
+    status = _overlapped.GetQueuedCompletionStatus(self._iocp, ms)
+  File "E:\Code\Project\Python\Telegram Study Assistant\app_initializer.py", line 130, in signal_handler
+    sys.exit(0)
+    ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 673, in stop
+    self.__update_fetcher_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1233, in _update_fetcher
+    await self.__update_fetcher()
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1212, in __update_fetcher
+    update = await self.update_queue.get()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+2025-09-18 14:54:45,209 - database - ERROR - Error saving user 1757878121: table users has no column named first_name
+2025-09-18 14:54:45,210 - app_initializer - ERROR - Exception while handling update Update(message=Message(channel_chat_created=False, chat=Chat(first_name='duong', id=1757878121, last_name='nguyen', type=<ChatType.PRIVATE>), date=datetime.datetime(2025, 9, 18, 7, 54, 45, tzinfo=datetime.timezone.utc), delete_chat_photo=False, entities=(MessageEntity(length=6, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='duong', id=1757878121, is_bot=False, language_code='en', last_name='nguyen'), group_chat_created=False, message_id=35, supergroup_chat_created=False, text='/start'), update_id=950112112): table users has no column named first_name
+2025-09-18 14:57:23,134 - telegram.ext.Application - CRITICAL - Fetching updates was aborted due to CancelledError(). Suppressing exception to ensure graceful shutdown.
+Traceback (most recent call last):
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 708, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 679, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 1989, in _run_once
+    event_list = self._selector.select(timeout)
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 446, in select
+    self._poll(timeout)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 775, in _poll
+    status = _overlapped.GetQueuedCompletionStatus(self._iocp, ms)
+  File "E:\Code\Project\Python\Telegram Study Assistant\app_initializer.py", line 130, in signal_handler
+    sys.exit(0)
+    ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 673, in stop
+    self.__update_fetcher_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1233, in _update_fetcher
+    await self.__update_fetcher()
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\site-packages\telegram\ext\_application.py", line 1212, in __update_fetcher
+    update = await self.update_queue.get()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thaid\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+2025-09-18 18:00:00,021 - app_initializer - ERROR - Exception while handling update None: object NoneType can't be used in 'await' expression
